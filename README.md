@@ -18,4 +18,4 @@ Search `index.html` for these and put in the real ones:
 | Phone and WhatsApp | `+880 1XXX-XXXXXX`, and the "WhatsApp order" and "Call for wholesale" buttons, which point to `#order` for now. Use `https://wa.me/8801XXXXXXXXX` and `tel:+8801XXXXXXXXX`. |
 | Social links | The Facebook, Instagram and TikTok icons in the footer point to `#top` for now. |
 
-Every change you push to the `main` branch goes live on the site in about a minute.
+GitHub Pages serves the `gh-pages` branch. Edit and push on `main` as usual: the "Publish site" workflow copies `main` to `gh-pages`, and the change is live in about a minute.
